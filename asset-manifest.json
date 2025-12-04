@@ -1,0 +1,10 @@
+{
+  "files": {
+    "main.js": "/personal-expense-tracker/static/js/main.b2cc668b.js",
+    "index.html": "/personal-expense-tracker/index.html",
+    "main.b2cc668b.js.map": "/personal-expense-tracker/static/js/main.b2cc668b.js.map"
+  },
+  "entrypoints": [
+    "static/js/main.b2cc668b.js"
+  ]
+}
