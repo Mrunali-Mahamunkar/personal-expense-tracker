@@ -55,10 +55,10 @@ src/
 
 ⚙️ Installation & Setup
 1️⃣ Clone the repository
-git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+git clone https://github.com/Mrunali-Mahamunkar/personal-expense-tracker.git
 
 2️⃣ Navigate to the project folder
-cd YOUR_REPO_NAME
+cd personal-expense-tracker
 
 3️⃣ Install dependencies
 npm install
@@ -100,8 +100,6 @@ useEffect(() => {
 ![alt text](image-1.png)
 ![alt text](image-2.png)
 
-![Dashboard](./screenshots/dashboard.png)
-![Add Transaction](./screenshots/form.png)
 
 🌟 Future Enhancements (Optional)
 
