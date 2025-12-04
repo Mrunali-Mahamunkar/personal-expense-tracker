@@ -1,70 +1,121 @@
-# Getting Started with Create React App
+📊 Personal Expense Tracker – React App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A clean and modern personal expense tracking dashboard built using React, featuring:
 
-## Available Scripts
+Add income and expenses
+Category selection
+Real-time summary
+Search and month filtering
+LocalStorage persistence
+Responsive modern UI
 
-In the project directory, you can run:
+This app allows users to track their monthly financial activity in a visually clean and user-friendly dashboard.
 
-### `npm start`
+🚀 Features
+✅ Add Transactions
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Add description, category, amount, type (income/expense), and date
+Beautiful UI with clean form layout
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+✅ Monthly Summary
 
-### `npm test`
+Displays total income, total expenses, and net balance
+Auto-calculated every time a transaction is added or removed
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+✅ Transaction Table
 
-### `npm run build`
+Clean and modern UI
+Includes Search bar and Month filter
+Fully responsive
+Edit/Delete buttons (if you add later)
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+✅ LocalStorage Support
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Your data will not disappear after refreshing or closing the browser.
+All transactions are saved using:
+localStorage.setItem("transactions", JSON.stringify(transactions));
+and loaded using:
+JSON.parse(localStorage.getItem("transactions"))
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+✅ Fully Responsive
 
-### `npm run eject`
+The layout adapts beautifully to desktops, tablets, and mobile screens.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+🛠️ Tech Stack
+Technology	Purpose
+React (Vite or CRA)	Frontend UI
+CSS / Flexbox / Grid	Styling
+LocalStorage	Data persistence
+Hooks (useState, useEffect)	State management
+📂 Project Structure
+src/
+│
+├── App.js
+├── index.js
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+⚙️ Installation & Setup
+1️⃣ Clone the repository
+git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+2️⃣ Navigate to the project folder
+cd YOUR_REPO_NAME
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+3️⃣ Install dependencies
+npm install
 
-## Learn More
+4️⃣ Start the development server
+npm start        # for create-react-app
+# or
+npm run dev      # for Vite
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+🧠 How Data is Stored
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+All transactions are stored in localStorage so the data stays even after:
 
-### Code Splitting
+✓ Refresh
+✓ Browser close
+✓ System restart
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+The saving logic:
 
-### Analyzing the Bundle Size
+useEffect(() => {
+  if (transactions.length > 0) {
+    localStorage.setItem("transactions", JSON.stringify(transactions));
+  }
+}, [transactions]);
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
 
-### Making a Progressive Web App
+The loading logic:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+useEffect(() => {
+  const saved = localStorage.getItem("transactions");
+  if (saved) {
+    setTransactions(JSON.parse(saved));
+  }
+}, []);
 
-### Advanced Configuration
+📸 Screenshots
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+![alt text](image.png)
+![alt text](image-1.png)
+![alt text](image-2.png)
 
-### Deployment
+![Dashboard](./screenshots/dashboard.png)
+![Add Transaction](./screenshots/form.png)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+🌟 Future Enhancements (Optional)
 
-### `npm run build` fails to minify
+Dark mode
+Category-wise charts
+Export to CSV
+User authentication
+Cloud database (Firebase / MongoDB)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+ Author
+Mrunali Mahamunkar
+
+Feel free to connect or contribute!
+
+⭐ Support the Project
+
+If you like this project, don’t forget to add a star ⭐ on GitHub!
